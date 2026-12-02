@@ -2,7 +2,7 @@
   "name": "claim-checker-marketplace",
   "description": "Claim Checker: verify what your coding agent says it did.",
   "owner": {
-    "name": "Shihab"
+    "name": "Md. Jafril Alam"
   },
   "plugins": [
     {
