@@ -32,7 +32,7 @@ Sentences with negations or hedges ("I couldn't run the tests", "the build shoul
 ## Install
 
 ```
-/plugin marketplace add 1707073Jafril/claim-checker
+/plugin marketplace add neuroxyz/claim-checker
 /plugin install claim-checker@claim-checker-marketplace
 ```
 
