@@ -1,0 +1,14 @@
+{
+  "name": "claim-checker-marketplace",
+  "description": "Claim Checker: verify what your coding agent says it did.",
+  "owner": {
+    "name": "Shihab"
+  },
+  "plugins": [
+    {
+      "name": "claim-checker",
+      "source": "./plugins/claim-checker",
+      "description": "Checks Claude's 'tests pass / build succeeds / I edited X' claims against what actually ran."
+    }
+  ]
+}

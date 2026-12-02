@@ -1,0 +1,16 @@
+{
+  "description": "Verify Claude's end-of-turn claims against the session's tool results",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/claim_checker.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
