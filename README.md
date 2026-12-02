@@ -59,6 +59,10 @@ Create `.claude/claim-checker.json` in your project:
 - `extra_commands`: regular expressions for your own test, build or lint commands.
 - Add `.claude/claim-checker.log.jsonl` to `.gitignore` if you don't want to commit the log.
 
+## Data and privacy
+
+Everything stays on your machine. Claim Checker reads the local session transcript that Claude Code gives the hook, and sends nothing over the network. The only thing it writes is `.claude/claim-checker.log.jsonl` in your project, which holds the claim text from Claude's final messages, the verdict and the matching command. It contains no file contents, but command lines may include whatever you typed in them, so keep the log out of git.
+
 ## Known limits
 
 - Vague claims ("it should work now") aren't checked.

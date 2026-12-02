@@ -2,7 +2,15 @@
   "name": "claim-checker",
   "version": "0.1.0",
   "description": "Stop hook that checks Claude's final claims (tests pass, build succeeds, lint clean, files edited) against what actually ran in the session, and sends Claude back when they aren't backed up.",
-  "author": { "name": "Md. Jafril Alam" },
+  "author": {
+    "name": "Md. Jafril Alam"
+  },
   "license": "MIT",
-  "keywords": ["hooks", "verification", "testing", "quality"]
+  "keywords": [
+    "hooks",
+    "verification",
+    "testing",
+    "quality"
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }
